@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PowerZone Prayagraj – Batteries, Inverters & Solar</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700;900&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fas fa-bolt"></i></span>
+        <span class="logo-text">Power<span class="logo-accent">Zone</span></span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#offers" class="nav-link">Offers</a></li>
+        <li><a href="#solar" class="nav-link">Solar Schemes</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="tel:+919876543210" class="btn-call"><i class="fas fa-phone"></i> Call Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-container">
+      <div class="hero-badge fade-in"><i class="fas fa-star"></i> #1 Trusted Power Shop in Prayagraj</div>
+      <h1 class="hero-title fade-in">
+        Reliable Batteries &<br><span class="highlight">Power Backup</span><br>Solutions in Prayagraj
+      </h1>
+      <p class="hero-sub fade-in">
+        Best deals on car batteries, inverter batteries, solar panels, and power backup systems. Authorized dealer of Exide, Amaron, Luminous & Microtek.
+      </p>
+      <div class="hero-actions fade-in">
+        <a href="#products" class="btn-primary"><i class="fas fa-th-large"></i> View Products</a>
+        <a href="tel:+919876543210" class="btn-secondary"><i class="fas fa-phone-alt"></i> Call Now</a>
+        <a href="https://wa.me/919876543210?text=Hello%2C%20I%20need%20help%20with%20battery%20or%20solar" target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      </div>
+      <div class="hero-stats fade-in">
+        <div class="stat"><span class="stat-num">5000+</span><span class="stat-label">Happy Customers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">15+</span><span class="stat-label">Years Experience</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">50+</span><span class="stat-label">Brands Available</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-glow"></div>
+      <div class="battery-anim">
+        <div class="batt-body">
+          <div class="batt-fill"></div>
+          <div class="batt-bolt"><i class="fas fa-bolt"></i></div>
+        </div>
+        <div class="batt-cap"></div>
+      </div>
+      <div class="orbit orbit1"><span class="orbit-dot"></span></div>
+      <div class="orbit orbit2"><span class="orbit-dot"></span></div>
+    </div>
+    <div class="hero-scroll"><span></span></div>
+  </section>
+
+  <!-- ===== BRANDS STRIP ===== -->
+  <section class="brands-strip">
+    <div class="brands-label">Authorized Dealer Of</div>
+    <div class="brands-track">
+      <div class="brands-inner">
+        <div class="brand-pill">Exide</div>
+        <div class="brand-pill">Amaron</div>
+        <div class="brand-pill">Luminous</div>
+        <div class="brand-pill">Microtek</div>
+        <div class="brand-pill">Okaya</div>
+        <div class="brand-pill">Su-Kam</div>
+        <div class="brand-pill">Livguard</div>
+        <div class="brand-pill">Eastman</div>
+        <!-- duplicate for infinite scroll -->
+        <div class="brand-pill">Exide</div>
+        <div class="brand-pill">Amaron</div>
+        <div class="brand-pill">Luminous</div>
+        <div class="brand-pill">Microtek</div>
+        <div class="brand-pill">Okaya</div>
+        <div class="brand-pill">Su-Kam</div>
+        <div class="brand-pill">Livguard</div>
+        <div class="brand-pill">Eastman</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS SECTION ===== -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Products</span>
+        <h2 class="section-title">Power Solutions <span class="accent">For Every Need</span></h2>
+        <p class="section-sub">From two-wheelers to solar rooftops — we have the right power product for you</p>
+      </div>
+      <div class="products-grid">
+
+        <div class="product-card reveal">
+          <div class="prod-icon-wrap" style="--clr:#f59e0b"><i class="fas fa-car"></i></div>
+          <h3>Car Batteries</h3>
+          <p>Maintenance-free & heavy-duty batteries for all car models. Long-lasting performance in Indian climate.</p>
+          <div class="prod-brands">
+            <span>Exide</span><span>Amaron</span><span>Livguard</span>
+          </div>
+          <button class="btn-enquire" onclick="openEnquiry('Car Battery')"><i class="fas fa-paper-plane"></i> Enquire Now</button>
+        </div>
+
+        <div class="product-card reveal">
+          <div class="prod-icon-wrap" style="--clr:#10b981"><i class="fas fa-motorcycle"></i></div>
+          <h3>Bike Batteries</h3>
+          <p>Compact, reliable batteries for all two-wheeler brands. Quick-start technology for effortless riding.</p>
+          <div class="prod-brands">
+            <span>Exide</span><span>Amaron</span><span>Okaya</span>
+          </div>
+          <button class="btn-enquire" onclick="openEnquiry('Bike Battery')"><i class="fas fa-paper-plane"></i> Enquire Now</button>
+        </div>
+
+        <div class="product-card reveal">
+          <div class="prod-icon-wrap" style="--clr:#3b82f6"><i class="fas fa-battery-full"></i></div>
+          <h3>Inverter Batteries</h3>
+          <p>Tall-tubular & flat-plate batteries for home inverters. High backup, low maintenance, long life cycle.</p>
+          <div class="prod-brands">
+            <span>Luminous</span><span>Exide</span><span>Eastman</span>
+          </div>
+          <button class="btn-enquire" onclick="openEnquiry('Inverter Battery')"><i class="fas fa-paper-plane"></i> Enquire Now</button>
+        </div>
+
+        <div class="product-card reveal">
+          <div class="prod-icon-wrap" style="--clr:#8b5cf6"><i class="fas fa-plug"></i></div>
+          <h3>Inverters & UPS</h3>
+          <p>Pure sine-wave inverters & UPS for homes and offices. Seamless power backup for all appliances.</p>
+          <div class="prod-brands">
+            <span>Luminous</span><span>Microtek</span><span>Su-Kam</span>
+          </div>
+          <button class="btn-enquire" onclick="openEnquiry('Inverter / UPS')"><i class="fas fa-paper-plane"></i> Enquire Now</button>
+        </div>
+
+        <div class="product-card reveal">
+          <div class="prod-icon-wrap" style="--clr:#f59e0b"><i class="fas fa-solar-panel"></i></div>
+          <h3>Solar Panels</h3>
+          <p>Mono-crystalline & poly-crystalline solar panels. Eligible for PM Surya Ghar government subsidy.</p>
+          <div class="prod-brands">
+            <span>Luminous</span><span>Microtek</span><span>Adani</span>
+          </div>
+          <button class="btn-enquire" onclick="openEnquiry('Solar Panel')"><i class="fas fa-paper-plane"></i> Enquire Now</button>
+        </div>
+
+        <div class="product-card reveal">
+          <div class="prod-icon-wrap" style="--clr:#ef4444"><i class="fas fa-server"></i></div>
+          <h3>UPS Batteries</h3>
+          <p>VRLA, SMF & Lithium batteries for computers, servers and critical equipment. Zero maintenance needed.</p>
+          <div class="prod-brands">
+            <span>Exide</span><span>Okaya</span><span>Eastman</span>
+          </div>
+          <button class="btn-enquire" onclick="openEnquiry('UPS Battery')"><i class="fas fa-paper-plane"></i> Enquire Now</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OFFERS SECTION ===== -->
+  <section class="section offers-section" id="offers">
+    <div class="offers-bg"></div>
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag alt">🔥 Limited Time</span>
+        <h2 class="section-title" style="color:#fff">Current <span class="accent">Offers & Deals</span></h2>
+        <p class="section-sub" style="color:rgba(255,255,255,0.7)">Grab these exclusive deals before they expire</p>
+      </div>
+      <div class="offers-grid">
+
+        <div class="offer-card reveal">
+          <div class="offer-badge">HOT</div>
+          <div class="offer-icon"><i class="fas fa-rupee-sign"></i></div>
+          <h3>₹500 Off</h3>
+          <p>On Inverter + Battery combo purchase. Valid on Luminous & Microtek brands only.</p>
+          <div class="offer-validity"><i class="fas fa-clock"></i> Valid till 31 March 2025</div>
+          <button class="btn-offer" onclick="openEnquiry('Inverter+Battery Combo Offer')">Claim Offer</button>
+        </div>
+
+        <div class="offer-card reveal featured-offer">
+          <div class="offer-badge star">★ BEST</div>
+          <div class="offer-icon"><i class="fas fa-solar-panel"></i></div>
+          <h3>Free Installation</h3>
+          <p>Get FREE solar panel installation with any rooftop solar system purchase above ₹25,000.</p>
+          <div class="offer-validity"><i class="fas fa-clock"></i> Valid till 30 April 2025</div>
+          <button class="btn-offer" onclick="openEnquiry('Free Solar Installation Offer')">Claim Offer</button>
+        </div>
+
+        <div class="offer-card reveal">
+          <div class="offer-badge">NEW</div>
+          <div class="offer-icon"><i class="fas fa-recycle"></i></div>
+          <h3>Exchange Offer</h3>
+          <p>Exchange your old battery and get up to ₹800 discount on your new battery purchase.</p>
+          <div class="offer-validity"><i class="fas fa-clock"></i> Ongoing offer</div>
+          <button class="btn-offer" onclick="openEnquiry('Battery Exchange Offer')">Claim Offer</button>
+        </div>
+
+        <div class="offer-card reveal">
+          <div class="offer-badge">EMI</div>
+          <div class="offer-icon"><i class="fas fa-credit-card"></i></div>
+          <h3>0% EMI Available</h3>
+          <p>Buy solar systems & inverters on easy 0% EMI — no cost, no hidden charges for 6 months.</p>
+          <div class="offer-validity"><i class="fas fa-clock"></i> On select products</div>
+          <button class="btn-offer" onclick="openEnquiry('0% EMI Offer')">Know More</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOLAR SCHEME SECTION ===== -->
+  <section class="section solar-section" id="solar">
+    <div class="container">
+      <div class="solar-layout">
+        <div class="solar-content reveal">
+          <span class="section-tag">Government Scheme</span>
+          <h2 class="section-title">PM Surya Ghar <span class="accent">Solar Subsidy</span> Available</h2>
+          <p>Under the <strong>PM Surya Ghar: Muft Bijli Yojana</strong>, households can install rooftop solar panels and receive up to <strong>₹78,000 subsidy</strong> from the Central Government.</p>
+          <ul class="solar-features">
+            <li><i class="fas fa-check-circle"></i> Up to 300 units FREE electricity per month</li>
+            <li><i class="fas fa-check-circle"></i> Subsidy up to ₹78,000 for 3kW system</li>
+            <li><i class="fas fa-check-circle"></i> Earn money by selling surplus power to grid</li>
+            <li><i class="fas fa-check-circle"></i> Reduce electricity bill by 80-90%</li>
+            <li><i class="fas fa-check-circle"></i> 25-year panel warranty from top brands</li>
+            <li><i class="fas fa-check-circle"></i> We handle paperwork & installation</li>
+          </ul>
+          <div class="solar-cta">
+            <button class="btn-primary" onclick="openEnquiry('Solar Consultation')"><i class="fas fa-solar-panel"></i> Get Solar Consultation</button>
+            <a href="tel:+919876543210" class="btn-secondary"><i class="fas fa-phone"></i> Call Expert</a>
+          </div>
+        </div>
+        <div class="solar-visual reveal">
+          <div class="solar-card-big">
+            <div class="solar-sun"><i class="fas fa-sun"></i></div>
+            <div class="solar-grid-icon">
+              <div class="s-row"><div class="s-cell"></div><div class="s-cell"></div><div class="s-cell"></div></div>
+              <div class="s-row"><div class="s-cell"></div><div class="s-cell"></div><div class="s-cell"></div></div>
+              <div class="s-row"><div class="s-cell"></div><div class="s-cell"></div><div class="s-cell"></div></div>
+            </div>
+            <div class="solar-stats-mini">
+              <div class="s-stat"><span>1kW</span><small>₹30,000 subsidy</small></div>
+              <div class="s-stat"><span>2kW</span><small>₹60,000 subsidy</small></div>
+              <div class="s-stat"><span>3kW+</span><small>₹78,000 subsidy</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Our <span class="accent">Services</span></h2>
+        <p class="section-sub">Complete power solution services at your doorstep in Prayagraj</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="svc-icon"><i class="fas fa-tools"></i></div>
+          <h4>Battery Installation</h4>
+          <p>Expert fitting of car, bike, and inverter batteries at your home or garage</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="svc-icon"><i class="fas fa-exchange-alt"></i></div>
+          <h4>Old Battery Exchange</h4>
+          <p>Bring your old battery and get the best exchange value on top brands</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="svc-icon"><i class="fas fa-truck"></i></div>
+          <h4>Home Delivery</h4>
+          <p>Same-day delivery across Prayagraj city for all battery and inverter orders</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="svc-icon"><i class="fas fa-solar-panel"></i></div>
+          <h4>Solar Installation</h4>
+          <p>End-to-end rooftop solar setup including wiring, inverter and subsidy paperwork</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="svc-icon"><i class="fas fa-heartbeat"></i></div>
+          <h4>Battery Health Check</h4>
+          <p>Free battery health diagnostics for your vehicle or inverter battery</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="svc-icon"><i class="fas fa-shield-alt"></i></div>
+          <h4>AMC & Warranty Support</h4>
+          <p>Annual maintenance contracts and brand warranty claim assistance</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BATTERY FINDER TOOL ===== -->
+  <section class="section finder-section" id="finder">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Smart Tool</span>
+        <h2 class="section-title">Battery <span class="accent">Finder</span></h2>
+        <p class="section-sub">Tell us your vehicle or device — we'll suggest the perfect battery</p>
+      </div>
+      <div class="finder-card reveal">
+        <div class="finder-form">
+          <div class="finder-step">
+            <label>Select Category</label>
+            <div class="finder-options" id="catOptions">
+              <button class="fopt active" data-cat="car">🚗 Car</button>
+              <button class="fopt" data-cat="bike">🏍️ Bike</button>
+              <button class="fopt" data-cat="inverter">🔌 Inverter</button>
+              <button class="fopt" data-cat="solar">☀️ Solar</button>
+            </div>
+          </div>
+          <div class="finder-step" id="modelStep">
+            <label id="modelLabel">Car Model / Brand</label>
+            <select id="modelSelect">
+              <option value="">-- Select Model --</option>
+            </select>
+          </div>
+          <div class="finder-step" id="extraStep" style="display:none">
+            <label id="extraLabel">Capacity / Requirement</label>
+            <select id="extraSelect">
+              <option value="">-- Select Capacity --</option>
+            </select>
+          </div>
+          <button class="btn-primary" id="findBtn" onclick="findBattery()"><i class="fas fa-search"></i> Find Battery</button>
+        </div>
+        <div class="finder-result" id="finderResult"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section testi-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Reviews</span>
+        <h2 class="section-title">What Our <span class="accent">Customers Say</span></h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Bought an Exide car battery here. Very professional installation and great price. Highly recommend to all Prayagraj residents!"</p>
+          <div class="testi-author"><div class="testi-avatar">RK</div><div><strong>Ramesh Kumar</strong><small>Civil Lines, Prayagraj</small></div></div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="stars">★★★★★</div>
+          <p>"Got my 2kW solar system installed with government subsidy. The team handled everything — really stress-free experience!"</p>
+          <div class="testi-author"><div class="testi-avatar">SP</div><div><strong>Sunita Pandey</strong><small>Naini, Prayagraj</small></div></div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="stars">★★★★☆</div>
+          <p>"Best deal on Luminous inverter battery combo. They delivered same day and even set it up at home. 5-star service!"</p>
+          <div class="testi-author"><div class="testi-avatar">AV</div><div><strong>Amit Verma</strong><small>George Town, Prayagraj</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Visit Us or <span class="accent">Contact Us</span></h2>
+        <p class="section-sub">We're here to help you with the right power solution</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info reveal">
+          <div class="contact-block">
+            <div class="cinfo-item">
+              <div class="cinfo-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <strong>Shop Address</strong>
+                <p>Near Civil Lines Bus Stand,<br>Station Road, Prayagraj,<br>Uttar Pradesh – 211001</p>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <div class="cinfo-icon"><i class="fas fa-phone-alt"></i></div>
+              <div>
+                <strong>Phone Numbers</strong>
+                <p><a href="tel:+919876543210">+91 98765 43210</a><br><a href="tel:+919876543211">+91 98765 43211</a></p>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <div class="cinfo-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <strong>Opening Hours</strong>
+                <p>Mon – Sat: 9:00 AM – 8:00 PM<br>Sunday: 10:00 AM – 5:00 PM</p>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <div class="cinfo-icon"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <strong>WhatsApp</strong>
+                <p><a href="https://wa.me/919876543210" target="_blank">+91 98765 43210</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-btns">
+            <a href="tel:+919876543210" class="btn-primary"><i class="fas fa-phone"></i> Call Now</a>
+            <a href="https://wa.me/919876543210?text=Hello%2C%20I%20need%20help%20with%20power%20solutions" target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+        <div class="contact-map reveal">
+          <div class="map-wrapper">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57635.34!2d81.8463!3d25.4358!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399acb3b2a0d0ed5%3A0x8ce1fd4e4f6f4a9f!2sPrayagraj%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1699999999999"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo footer-logo">
+            <span class="logo-icon"><i class="fas fa-bolt"></i></span>
+            <span class="logo-text">Power<span class="logo-accent">Zone</span></span>
+          </div>
+          <p>Your trusted power partner in Prayagraj. Quality batteries, inverters, and solar solutions since 2009.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://wa.me/919876543210" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h5>Products</h5>
+          <ul>
+            <li><a href="#products">Car Batteries</a></li>
+            <li><a href="#products">Bike Batteries</a></li>
+            <li><a href="#products">Inverter Batteries</a></li>
+            <li><a href="#products">Inverters & UPS</a></li>
+            <li><a href="#products">Solar Panels</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#services">Battery Installation</a></li>
+            <li><a href="#services">Home Delivery</a></li>
+            <li><a href="#services">Battery Exchange</a></li>
+            <li><a href="#services">Solar Installation</a></li>
+            <li><a href="#services">Health Check</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h5>Contact Us</h5>
+          <p><i class="fas fa-map-marker-alt"></i> Civil Lines, Prayagraj, UP – 211001</p>
+          <p><i class="fas fa-phone"></i> <a href="tel:+919876543210">+91 98765 43210</a></p>
+          <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/919876543210">WhatsApp Us</a></p>
+          <p><i class="fas fa-clock"></i> Mon–Sat: 9AM – 8PM</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 PowerZone Prayagraj. All Rights Reserved. | Designed with <i class="fas fa-heart" style="color:#f59e0b"></i> for Prayagraj</p>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING WHATSAPP ===== -->
+  <a href="https://wa.me/919876543210?text=Hello%2C%20I%20need%20help%20with%20power%20solutions" target="_blank" class="float-wa" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip">Chat with us!</span>
+  </a>
+
+  <!-- ===== ENQUIRY MODAL ===== -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+      <h3>Enquire About <span id="modalProduct" class="accent"></span></h3>
+      <p>Send us your enquiry via WhatsApp or call us directly.</p>
+      <div class="modal-actions">
+        <a id="modalWA" href="#" target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp Enquiry</a>
+        <a href="tel:+919876543210" class="btn-primary"><i class="fas fa-phone"></i> Call Now</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
